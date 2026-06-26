@@ -18,7 +18,7 @@ I work on computer vision, multimedia systems, and practical deep learning tools
 
 ## Selected Work
 
-- [CoOops](https://github.com/ColdZero00/project_cooops): browser-first co-op puzzle platformer prototype using TypeScript, Phaser, and Socket.IO.
+- [CoOops](https://github.com/ColdZero00/cooops-game): browser-first co-op puzzle platformer prototype using TypeScript, Phaser, and Socket.IO.
 - Video search system: private while being cleaned for release; uses TransNet2, CLIP, FAISS, SQLite, Streamlit, and DRES integration.
 - 3DGS thesis notes and experiments: private while thesis work is in progress.
 
